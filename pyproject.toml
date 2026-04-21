@@ -21,7 +21,7 @@ dependencies = [
     "psutil>=7.0.0",
     "pydantic==2.11.7",
     "pydantic-yaml==1.5.1",
-    "python-dotenv==1.1.1",
+    "python-dotenv==1.2.2",
     "requests>=2.32.4",
     "rich>=14.0.0",
     "rogue-ai-sdk>=0.1.3",
