@@ -38,7 +38,7 @@
     "typescript": "^5.9.2"
   },
   "dependencies": {
-    "ws": "^8.14.0"
+    "ws": "^8.20.1"
   },
   "engines": {
     "node": ">=16.0.0"
